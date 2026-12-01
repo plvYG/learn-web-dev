@@ -1,14 +1,172 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Выбор даты и времени</title>
+    <title>Выбор даты и времени — Барбершоп</title>
     <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="page">
-      <!-- Перенесите вашу верстку. Удалите статичные данные. Подключите скрипт -->
-    </div>
-  </body>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="logo-box">LOGO</a>
+            <nav class="main-nav" aria-label="Основная навигация">
+                <a href="#masters" class="nav-link">Мастера</a>
+                <a href="#services" class="nav-link">Услуги</a>
+                <a href="#booking" class="nav-link nav-link--active">Запись</a>
+                <a href="#reviews" class="nav-link">Отзывы</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="stepper-section" aria-label="Этапы записи">
+        <div class="container stepper-list">
+            <div class="step-item step-item--done">
+                <span class="step-num">1</span>
+                <span class="step-line"></span>
+            </div>
+            <div class="step-item step-item--done">
+                <span class="step-num">2</span>
+                <span class="step-line"></span>
+            </div>
+            <div class="step-item step-item--current">
+                <span class="step-num">3</span>
+                <span class="step-line"></span>
+            </div>
+            <div class="step-item">
+                <span class="step-num">4</span>
+                <span class="step-line"></span>
+            </div>
+            <div class="step-item step-item--last">
+                <span class="step-num">5</span>
+            </div>
+        </div>
+    </section>
+
+    <main id="booking" class="booking-main">
+        <div class="container">
+            <div class="page-heading">
+                <p class="page-kicker">Шаг 3 из 5</p>
+                <h1 class="page-title">Выберите дату и время визита</h1>
+            </div>
+
+            <div class="picker-grid">
+                <section class="calendar-card" aria-label="Календарь">
+                    <div class="calendar-top">
+                        <h2 class="card-title">Декабрь 2026</h2>
+                        <div class="calendar-controls">
+                            <button type="button" class="icon-btn" aria-label="Предыдущий месяц">&lt;</button>
+                            <button type="button" class="icon-btn" aria-label="Следующий месяц">&gt;</button>
+                        </div>
+                    </div>
+
+                    <div class="weekdays-grid">
+                        <span class="weekday">Пн</span>
+                        <span class="weekday">Вт</span>
+                        <span class="weekday">Ср</span>
+                        <span class="weekday">Чт</span>
+                        <span class="weekday">Пт</span>
+                        <span class="weekday">Сб</span>
+                        <span class="weekday">Вс</span>
+                    </div>
+
+                    <div class="days-grid">
+                        <button type="button" class="day-btn day-btn--muted" disabled>30</button>
+                        <button type="button" class="day-btn day-btn--muted" disabled>1</button>
+                        <button type="button" class="day-btn day-btn--muted" disabled>2</button>
+                        <button type="button" class="day-btn">3</button>
+                        <button type="button" class="day-btn">4</button>
+                        <button type="button" class="day-btn">5</button>
+                        <button type="button" class="day-btn">6</button>
+
+                        <button type="button" class="day-btn">7</button>
+                        <button type="button" class="day-btn">8</button>
+                        <button type="button" class="day-btn">9</button>
+                        <button type="button" class="day-btn">10</button>
+                        <button type="button" class="day-btn day-btn--selected" aria-pressed="true">11</button>
+                        <button type="button" class="day-btn">12</button>
+                        <button type="button" class="day-btn">13</button>
+
+                        <button type="button" class="day-btn">14</button>
+                        <button type="button" class="day-btn">15</button>
+                        <button type="button" class="day-btn">16</button>
+                        <button type="button" class="day-btn">17</button>
+                        <button type="button" class="day-btn">18</button>
+                        <button type="button" class="day-btn">19</button>
+                        <button type="button" class="day-btn">20</button>
+
+                        <button type="button" class="day-btn">21</button>
+                        <button type="button" class="day-btn">22</button>
+                        <button type="button" class="day-btn">23</button>
+                        <button type="button" class="day-btn">24</button>
+                        <button type="button" class="day-btn">25</button>
+                        <button type="button" class="day-btn">26</button>
+                        <button type="button" class="day-btn">27</button>
+                    </div>
+                </section>
+
+                <section class="slots-card" aria-label="Доступное время">
+                    <h2 class="card-title">Доступное время</h2>
+
+                    <div class="slots-grid">
+                        <button type="button" class="slot-btn">10:00</button>
+                        <button type="button" class="slot-btn slot-btn--booked" disabled aria-disabled="true">
+                            <span class="slot-time">11:00</span>
+                            <span class="slot-status">Занято</span>
+                        </button>
+
+                        <button type="button" class="slot-btn">12:00</button>
+                        <button type="button" class="slot-btn slot-btn--booked" disabled aria-disabled="true">
+                            <span class="slot-time">13:00</span>
+                            <span class="slot-status">Занято</span>
+                        </button>
+
+                        <button type="button" class="slot-btn slot-btn--selected" aria-pressed="true">14:00</button>
+                        <button type="button" class="slot-btn">15:30</button>
+
+                        <button type="button" class="slot-btn">17:00</button>
+                        <button type="button" class="slot-btn">18:30</button>
+                    </div>
+                </section>
+            </div>
+
+            <div class="booking-footer-bar">
+                <p class="selection-summary">Выбрано: 11 декабря, пятница · 14:00 · Стрижка + оформление бороды</p>
+                <button type="button" class="submit-btn">Продолжить</button>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contacts" class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-box">LOGO</span>
+                    <p class="footer-desc">
+                        Мужская парикмахерская и барбершоп: точные стрижки, уход за бородой и удобная онлайн-запись.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-heading">Режим работы</h3>
+                    <p class="footer-text">Ежедневно с 10:00 до 21:00</p>
+                    <p class="footer-text">Без перерыва и выходных</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-heading">Контакты</h3>
+                    <p class="footer-text">ул. Ленина, 24</p>
+                    <p class="footer-text">+7 (900) 000-00-00</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Барбершоп. Все права защищены.</span>
+                <span>Политика конфиденциальности</span>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
 </html>
