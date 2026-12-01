@@ -1,0 +1,423 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f5f6;
+    color: #1f2124;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Шапка */
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e4e6e8;
+}
+
+.header-inner {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 14px;
+    background-color: #e6e8eb;
+    color: #2b2e33;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+    .logo-box:hover {
+        background-color: #d5d8dd;
+        transform: translateY(-1px);
+    }
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.nav-link {
+    color: #6b7078;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+    .nav-link:hover,
+    .nav-link--active {
+        color: #1f2124;
+        border-bottom-color: #1f2124;
+    }
+
+/* Степпер этапов */
+.stepper-section {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e4e6e8;
+    padding: 20px 0;
+}
+
+.stepper-list {
+    display: flex;
+    align-items: center;
+}
+
+.step-item {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.step-item--last {
+    flex: 0 0 auto;
+}
+
+.step-num {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #e5e7ea;
+    color: #9aa0a8;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.step-item--done .step-num {
+    background-color: #6c7075;
+    color: #ffffff;
+}
+
+.step-item--current .step-num {
+    background-color: #1f2124;
+    color: #ffffff;
+}
+
+.step-line {
+    height: 2px;
+    background-color: #e5e7ea;
+    flex: 1;
+    margin: 0 12px;
+}
+
+.step-item--done .step-line,
+.step-item--current .step-line {
+    background-color: #1f2124;
+}
+
+/* Основной контент */
+.booking-main {
+    padding: 40px 0 56px;
+}
+
+.page-heading {
+    margin-bottom: 28px;
+}
+
+.page-kicker {
+    font-size: 13px;
+    font-weight: 600;
+    color: #6b7078;
+    margin-bottom: 6px;
+}
+
+.page-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2124;
+}
+
+.picker-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: start;
+}
+
+.calendar-card,
+.slots-card {
+    background-color: #ffffff;
+    border: 1px solid #dfe2e6;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.calendar-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f2124;
+}
+
+.calendar-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.icon-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    border: 1px solid #d5d9df;
+    background-color: #f4f5f7;
+    color: #1f2124;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .icon-btn:hover {
+        background-color: #e3e6ea;
+        box-shadow: 0 4px 10px rgba(31, 33, 36, 0.12);
+    }
+
+.weekdays-grid,
+.days-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    text-align: center;
+}
+
+.weekdays-grid {
+    margin-bottom: 10px;
+}
+
+.weekday {
+    font-size: 12px;
+    font-weight: 700;
+    color: #6b7078;
+    padding: 4px 0;
+}
+
+.day-btn {
+    height: 40px;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    background-color: #eceef1;
+    color: #1f2124;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .day-btn:hover:not(:disabled) {
+        background-color: #dce0e6;
+        box-shadow: 0 4px 10px rgba(31, 33, 36, 0.14);
+    }
+
+.day-btn--selected {
+    background-color: #1f2124;
+    color: #ffffff;
+}
+
+    .day-btn--selected:hover {
+        background-color: #34383d;
+        color: #ffffff;
+    }
+
+.day-btn--muted,
+.day-btn:disabled {
+    background-color: #f7f8fa;
+    color: #b8bec7;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Слоты времени */
+.slots-card .card-title {
+    margin-bottom: 20px;
+}
+
+.slots-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.slot-btn {
+    min-height: 54px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #d5d9df;
+    background-color: #ffffff;
+    color: #1f2124;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .slot-btn:hover:not(:disabled) {
+        background-color: #f2f4f7;
+        border-color: #1f2124;
+        box-shadow: 0 4px 12px rgba(31, 33, 36, 0.12);
+    }
+
+.slot-btn--selected {
+    background-color: #1f2124;
+    border-color: #1f2124;
+    color: #ffffff;
+}
+
+    .slot-btn--selected:hover {
+        background-color: #34383d;
+        border-color: #34383d;
+        color: #ffffff;
+    }
+
+/* Занятые слоты визуально отличаются от свободных */
+.slot-btn--booked,
+.slot-btn--booked:hover,
+.slot-btn:disabled {
+    background-color: #e6e8ec;
+    border-color: #d8dce2;
+    color: #9aa0a8;
+    text-decoration: line-through;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.slot-status {
+    font-size: 11px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+/* Нижняя строка действия */
+.booking-footer-bar {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #dfe2e6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.selection-summary {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555a62;
+}
+
+.submit-btn {
+    min-width: 190px;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1f2124;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .submit-btn:hover {
+        background-color: #363a40;
+        box-shadow: 0 6px 16px rgba(31, 33, 36, 0.2);
+    }
+
+/* Подвал */
+.site-footer {
+    background-color: #26282b;
+    color: #c7ccd4;
+    padding: 44px 0 28px;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 32px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid #3c4046;
+}
+
+.footer-desc {
+    margin-top: 14px;
+    max-width: 360px;
+    font-size: 14px;
+    color: #9fa5af;
+}
+
+.footer-heading {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.footer-text {
+    font-size: 14px;
+    color: #b4bac2;
+    margin-bottom: 6px;
+}
+
+.footer-bottom {
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: #8b919b;
+}
+
+@media (max-width: 820px) {
+    .picker-grid,
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+
+    .header-inner {
+        flex-direction: column;
+        padding: 14px 24px;
+    }
+
+    .main-nav {
+        justify-content: center;
+        gap: 16px;
+    }
+}
